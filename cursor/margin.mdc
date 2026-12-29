@@ -6,7 +6,8 @@ alwaysApply: false
 # Margin
 
 The `margin` MCP server reads ONE project, the one the `MARGIN_INGEST_KEY` belongs to. It
-only reads. Never ask the user to paste the key into the chat or write it into a repo file.
+cannot spend the user's money with that key. Never ask the user to paste the key into the chat or
+write it into a repo file.
 
 **Where the money goes.** Call `margin_jobs` (spend per job over 30 days, model, whether an
 eval covers it, concentration), `margin_portfolio_economics` (totals and cost per passed

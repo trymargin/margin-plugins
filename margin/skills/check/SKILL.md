@@ -44,7 +44,7 @@ refusal. Then read the verdict with `margin_faceoff_status` once the run finishe
 Margin's gate, not yours: report it as given, refusals included, and do not re-judge the numbers.
 A passing change still becomes a pull request only when a person opens it in the console.
 
-**Otherwise**, the ingest key this plugin uses can read but never spend. Give the user the
+**Otherwise**, the ingest key this plugin uses cannot queue a face-off or spend the user's money. Give the user the
 `queue_in` link `margin_optimize` returns (https://console.trymargin.io/me) and the exact move to
 pick, by its `level`, `target` and `lever`. Do not look for another route. To let you request
 tests yourself, the user creates an agent key with a spend limit in the console and connects it:

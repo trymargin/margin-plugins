@@ -1,8 +1,8 @@
 {
   "name": "margin",
   "displayName": "Margin",
-  "version": "0.2.0",
-  "description": "Cost and value per outcome for your AI agents: connect them to Margin, see spend per job, find the steps worth a face-off, and get Margin's verdict on a model or eval change before you make it. Anything that spends needs an agent key with a spend limit that a person creates.",
+  "version": "0.2.1",
+  "description": "Independent, signed release checks for AI changes: whether a new model, prompt or tool holds up, got worse, or is too close to call on your own eval cases. Also shows spend per job. Running a change on both models needs an agent key with a spend limit that a person creates.",
   "author": {
     "name": "Margin",
     "url": "https://trymargin.io"
@@ -12,8 +12,10 @@
   "privacyPolicyUrl": "https://trymargin.io/privacy",
   "termsOfServiceUrl": "https://trymargin.io/terms",
   "keywords": [
-    "llm-cost",
     "evals",
+    "regression-testing",
+    "model-migration",
+    "llm-cost",
     "observability",
     "mcp"
   ],

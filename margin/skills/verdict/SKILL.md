@@ -45,7 +45,8 @@ Open the change as a pull request only when the verdict is `promoted`, and say i
 which Margin verdict it rests on. A person merges it. After the merge, Margin re-measures on the
 next run; check `after_merge` in `margin_faceoff_status` and report if the change stopped holding.
 
-If no `margin-agent` server is connected, the ingest key can run `margin_fit_check` only. To let
+If no `margin-agent` server is connected, the ingest key can run `margin_fit_check`, and
+`margin_check_experiments` on two runs already scored; it cannot run the change itself. To let
 you request verdicts, the user creates an agent key with a spend limit (Settings > Agent keys) and
 connects it:
 

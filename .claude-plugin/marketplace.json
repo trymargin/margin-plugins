@@ -1,12 +1,12 @@
 {
   "name": "margin",
-  "description": "Margin: cost and value per outcome for your AI workforce, inside your coding agent.",
+  "description": "Margin: independent, signed release checks for AI changes, inside your coding agent.",
   "owner": { "name": "Margin", "url": "https://trymargin.io" },
   "plugins": [
     {
       "name": "margin",
       "source": "./margin",
-      "description": "Connect your agents to Margin, see where the money goes per job, find the steps worth a face-off, and read the verdicts.",
+      "description": "Check whether a new model, prompt or tool holds up on your own eval cases, and see what each AI job costs.",
       "category": "observability"
     }
   ]

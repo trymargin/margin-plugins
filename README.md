@@ -1,6 +1,6 @@
 # Margin plugins
 
-Margin inside your coding agent: see what each AI job costs, which steps are worth a face-off, and the verdicts. The tools only read. Face-offs and pull requests stay in the [Margin console](https://trymargin.io).
+Independent, signed release checks for AI changes, inside your coding agent: a new model, prompt or tool holds up, got worse, or is too close to call. It also shows what each AI job costs. The project key cannot spend your money: it reads your numbers, says whether your eval cases are enough to decide on, and compares two runs you already scored. Running the change on both models needs an agent key with a dollar limit, which a person creates and connects (`margin:verdict` shows how). A person merges every pull request.
 
 You need a Margin ingest key (`mgk_…`) from the console or [trymargin.io/start](https://trymargin.io/start).
 
@@ -27,6 +27,6 @@ Append `dsh/cordis.patch.yml` to your profile's `cordis.patch.yml`, or run `dsh 
 
 ## What it reads
 
-The MCP server at `https://trymargin.io/api/mcp` returns your project's own cost, outcome and recommendation data, scoped to the key. It never sees your prompts. Docs: [trymargin.io/docs](https://trymargin.io/docs).
+The MCP server at `https://trymargin.io/api/mcp` returns your project's own cost, outcome and recommendation data, scoped to the key. The meter has no field for prompts or answers. When your agent sends eval cases for a check, their text does reach Margin; [what happens to it](https://trymargin.io/security#replay). Docs: [trymargin.io/docs](https://trymargin.io/docs).
 
 MIT licensed.
